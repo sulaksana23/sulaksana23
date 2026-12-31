@@ -46,9 +46,9 @@ For cafes, restaurants and shops, with several branches in one app.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/sulaksana23/laundry"><img src="https://raw.githubusercontent.com/sulaksana23/laundry/HEAD/docs/images/ringkasan.png" alt="LaundryOS overview page"></a>
+<a href="https://github.com/sulaksana23/laundry-os"><img src="https://raw.githubusercontent.com/sulaksana23/laundry-os/HEAD/docs/images/ringkasan.png" alt="LaundryOS overview page"></a>
 
-### [LaundryOS](https://github.com/sulaksana23/laundry)
+### [LaundryOS](https://github.com/sulaksana23/laundry-os)
 
 Runs a laundry from drop-off to pickup.
 
@@ -73,8 +73,8 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 | [The Ting Tings guest house](https://thetingtings.balitechsolution.com) | Website and booking system with an admin dashboard, booking engine sync and dynamic pricing, in two languages | Rust, Axum, PostgreSQL, Docker |
 | [Desa Suka Komen](https://desasukakomen.balitechsolution.com) | Interactive 3D village that grows from viewers' comments, with TikTok LIVE integration | Rust, Axum, Three.js, SQLite |
 | [School information system](https://github.com/sulaksana23/school-information-system) | Attendance, grades, schedules and reports for many schools, with each school's data kept separate | Laravel, React, TypeScript, MariaDB |
-| [KosManager](https://github.com/sulaksana23/KosManagement) ([live](https://kos-management-eight.vercel.app)) | Boarding house rooms, contracts, invoices, payments and complaints | Next.js, TypeScript, Drizzle, PostgreSQL |
-| [School library](https://github.com/sulaksana23/perpus-app) | Book loans, returns and account approval | Laravel, Blade, MySQL |
+| [KosManager](https://github.com/sulaksana23/kos-manager) ([live](https://kos-management-eight.vercel.app)) | Boarding house rooms, contracts, invoices, payments and complaints | Next.js, TypeScript, Drizzle, PostgreSQL |
+| [School library](https://github.com/sulaksana23/school-library) | Book loans, returns and account approval | Laravel, Blade, MySQL |
 | [Expense tracker](https://github.com/sulaksana23/nextjs-expense-tracker) ([live](https://nextjs-expense-tracker-coral.vercel.app)) | Personal income and spending with monthly charts | Next.js, Prisma, PostgreSQL |
 | [Grocery landing page](https://github.com/sulaksana23/grocery-landing) | One-page store website whose content is edited in a single file | HTML, CSS, JavaScript |
 
