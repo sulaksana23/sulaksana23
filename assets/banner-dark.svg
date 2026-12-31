@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Bayu, full-stack developer</title>
+<desc id="d">Business applications for shops, laundries, schools and boarding houses, shown as a printed receipt.</desc>
+<style>.s{font-family:'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,'SF Mono',Consolas,'DejaVu Sans Mono',monospace;font-size:19px}</style>
+<rect width="1200" height="340" rx="18" fill="#10282a"/>
+<g class="s"><text x="64" y="132" font-size="76" font-weight="700" fill="#f1f7f5">Bayu</text>
+<text x="66" y="184" font-size="31" font-weight="600" fill="#5fd0bf">Full-stack developer</text>
+<text x="66" y="234" font-size="24" fill="#a9c4c0">Apps that run the daily work of shops,</text>
+<text x="66" y="266" font-size="24" fill="#a9c4c0">laundries, schools and boarding houses.</text></g>
+<path d="M760 0H1120V290l-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14-15 14-15-14Z" fill="#f4f1e8"/>
+<g class="m" fill="#24393a"><text x="788" y="48" font-weight="700">ORDER</text><text x="1092" y="48" text-anchor="end">QTY</text>
+<path d="M788 66H1092M788 226H1092" stroke="#24393a" stroke-dasharray="5 5" fill="none"/>
+<text x="788" y="100">Point of sale</text><text x="1092" y="100" text-anchor="end">1</text>
+<text x="788" y="134">Laundry system</text><text x="1092" y="134" text-anchor="end">1</text>
+<text x="788" y="168">School records</text><text x="1092" y="168" text-anchor="end">1</text>
+<text x="788" y="202">Kos management</text><text x="1092" y="202" text-anchor="end">1</text>
+<text x="788" y="260" font-weight="700">NEXT</text><text x="1092" y="260" text-anchor="end" font-weight="700" fill="#a83a1b">your project</text></g>
+</svg>
