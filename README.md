@@ -1,13 +1,27 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Bayu, full-stack developer. Apps that run the daily work of shops, laundries, schools and boarding houses." width="100%">
+  <img src="assets/banner-light.svg" alt="I Wayan Bayu Sulaksana, software development supervisor and full-stack developer. Apps that run the daily work of shops, laundries, schools and boarding houses." width="100%">
 </picture>
 
-I build web applications for small businesses and schools with **Laravel, Rust, React and Next.js**, from the database to the screen staff use every day.
+I lead a team of three developers and still write production code myself. In **7+ years in IT** I've built supplier portals, purchasing, single sign-on and point of sale systems, mainly with **Laravel, MySQL and PostgreSQL**, and more recently **Rust and Next.js**.
 
-**Open to freelance work and collaboration:** [balitechsolution1@gmail.com](mailto:balitechsolution1@gmail.com)
+- **400+ active users** on the supplier portal I developed at PT. Global Retailindo Pratama
+- **800+ users** on [balitechsolution.com](https://balitechsolution.com), the platform I build and run
+- Based in **Bali, Indonesia (UTC+8)**, open to full-time roles and freelance projects, on-site, hybrid or remote
 
-[Featured projects](#featured-projects) | [More work](#more-work) | [What I can build](#what-i-can-build) | [Tech stack](#tech-stack) | [How I work](#how-i-work)
+[Website and CV](https://cv.balitechsolution.com/en) | [LinkedIn](https://www.linkedin.com/in/i-wayan-bayu-sulaksana-03b5b5156/) | [Email](mailto:balitechsolution1@gmail.com) | [Download CV (PDF)](https://cv.balitechsolution.com/cv.pdf?lang=en)
+
+## Experience
+
+| Period | Role | Focus |
+| --- | --- | --- |
+| Jun 2025 to now | **Software Development Supervisor**, PT. Global Retailindo Pratama | Team of three, system design, code review and releases. Designed the ID management system connected to company SSO |
+| Dec 2022 to Jun 2025 | **Web Programmer**, PT. Global Retailindo Pratama | Supplier portal, payment receipt portal, purchase requisitions, and SSO with OAuth2 and Laravel Passport |
+| Aug to Dec 2022 | **Programmer**, Uncover Bali | Digital products for tourism |
+| Apr 2021 to Jul 2022 | **Programmer**, PT. Jinom Network Indonesia | Application features, bug fixes and technical support |
+| Jun to Oct 2019 | **IT Support Technician**, PT. Danaco Global Solusi | Hardware, software and network support |
+
+I also take freelance projects as **Bali Tech Solution**.
 
 ## Featured projects
 
@@ -56,6 +70,8 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [The Ting Tings guest house](https://thetingtings.balitechsolution.com) | Website and booking system with an admin dashboard, booking engine sync and dynamic pricing, in two languages | Rust, Axum, PostgreSQL, Docker |
+| [Desa Suka Komen](https://desasukakomen.balitechsolution.com) | Interactive 3D village that grows from viewers' comments, with TikTok LIVE integration | Rust, Axum, Three.js, SQLite |
 | [School information system](https://github.com/sulaksana23/sistem_informasi_sekolah) | Attendance, grades, schedules and reports for many schools, with each school's data kept separate | Laravel, React, TypeScript, MariaDB |
 | [KosManager](https://github.com/sulaksana23/KosManagement) ([live](https://kos-management-eight.vercel.app)) | Boarding house rooms, contracts, invoices, payments and complaints | Next.js, TypeScript, Drizzle, PostgreSQL |
 | [School library](https://github.com/sulaksana23/perpus-app) | Book loans, returns and account approval | Laravel, Blade, MySQL |
@@ -66,7 +82,8 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 
 - **Business systems:** cashier, orders, stock, billing, finance and reports
 - **Multi-branch or multi-tenant apps:** separate data and roles for each branch, school or owner
-- **Customer pages:** QR ordering, order tracking and tenant applications
+- **Internal tools:** purchasing, supplier portals, single sign-on and user management
+- **Customer pages:** online booking, QR ordering, order tracking and tenant applications
 - **Landing pages:** fast, mobile-friendly pages the owner can update
 
 ## Tech stack
@@ -80,10 +97,17 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 
 ## How I work
 
+- **Led with standards:** sprint planning, code review, documentation and release steps for the team.
 - **Tested:** the POS, laundry, school and KosManager repositories include automated tests.
 - **Documented:** main projects come with setup steps, screenshots or flow diagrams.
 - **Clear about limits:** the POS and LaundryOS READMEs list what the app doesn't do yet.
 
+## Education and languages
+
+- **Bachelor's degree (S1), Information Systems**, STIKOM Bali, 2020 to 2022
+- **Diploma (D3), Information Systems Management**, Politeknik Negeri Bali, 2017 to 2020
+- **Indonesian** (native), **English** (basic)
+
 ## Contact
 
-Have a project in mind? Email [balitechsolution1@gmail.com](mailto:balitechsolution1@gmail.com) with what your business does and what you want to simplify.
+Hiring, or have a project in mind? Email [balitechsolution1@gmail.com](mailto:balitechsolution1@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/i-wayan-bayu-sulaksana-03b5b5156/).
