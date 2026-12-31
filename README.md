@@ -70,7 +70,7 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [POS Kasir](https://github.com/sulaksana23/pos-kasir) | Android cashier app for the point of sale that keeps selling offline and syncs later | Flutter, Dart, SQLite |
+| [POS Cashier](https://github.com/sulaksana23/pos-cashier) | Android cashier app for the point of sale that keeps selling offline and syncs later | Flutter, Dart, SQLite |
 | [The Ting Tings guest house](https://thetingtings.balitechsolution.com) | Website and booking system with an admin dashboard, booking engine sync and dynamic pricing, in two languages | Rust, Axum, PostgreSQL, Docker |
 | [Desa Suka Komen](https://desasukakomen.balitechsolution.com) | Interactive 3D village that grows from viewers' comments, with TikTok LIVE integration | Rust, Axum, Three.js, SQLite |
 | [School information system](https://github.com/sulaksana23/school-information-system) | Attendance, grades, schedules and reports for many schools, with each school's data kept separate | Laravel, React, TypeScript, MariaDB |
