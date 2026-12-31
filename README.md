@@ -85,6 +85,7 @@ Screenshots use sample data. All three apps have an Indonesian interface.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [receiptmark](https://github.com/sulaksana23/receiptmark) | Open source tool that turns plain text into receipts, as a picture or on a thermal printer | Rust |
 | [The Ting Tings guest house](https://thetingtings.balitechsolution.com) | Website and booking system with an admin dashboard, booking engine sync and dynamic pricing, in two languages | Rust, Axum, PostgreSQL, Docker |
 | [Desa Suka Komen](https://desasukakomen.balitechsolution.com) | Interactive 3D village that grows from viewers' comments, with TikTok LIVE integration | Rust, Axum, Three.js, SQLite |
 | [School information system](https://github.com/sulaksana23/school-information-system) | Attendance, grades, schedules and reports for many schools, with each school's data kept separate | Laravel, React, TypeScript, MariaDB |
