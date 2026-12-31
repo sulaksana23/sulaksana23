@@ -72,7 +72,7 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 | --- | --- | --- |
 | [The Ting Tings guest house](https://thetingtings.balitechsolution.com) | Website and booking system with an admin dashboard, booking engine sync and dynamic pricing, in two languages | Rust, Axum, PostgreSQL, Docker |
 | [Desa Suka Komen](https://desasukakomen.balitechsolution.com) | Interactive 3D village that grows from viewers' comments, with TikTok LIVE integration | Rust, Axum, Three.js, SQLite |
-| [School information system](https://github.com/sulaksana23/sistem_informasi_sekolah) | Attendance, grades, schedules and reports for many schools, with each school's data kept separate | Laravel, React, TypeScript, MariaDB |
+| [School information system](https://github.com/sulaksana23/school-information-system) | Attendance, grades, schedules and reports for many schools, with each school's data kept separate | Laravel, React, TypeScript, MariaDB |
 | [KosManager](https://github.com/sulaksana23/KosManagement) ([live](https://kos-management-eight.vercel.app)) | Boarding house rooms, contracts, invoices, payments and complaints | Next.js, TypeScript, Drizzle, PostgreSQL |
 | [School library](https://github.com/sulaksana23/perpus-app) | Book loans, returns and account approval | Laravel, Blade, MySQL |
 | [Expense tracker](https://github.com/sulaksana23/nextjs-expense-tracker) ([live](https://nextjs-expense-tracker-coral.vercel.app)) | Personal income and spending with monthly charts | Next.js, Prisma, PostgreSQL |
