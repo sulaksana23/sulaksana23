@@ -70,6 +70,7 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [POS Kasir](https://github.com/sulaksana23/pos-kasir) | Android cashier app for the point of sale that keeps selling offline and syncs later | Flutter, Dart, SQLite |
 | [The Ting Tings guest house](https://thetingtings.balitechsolution.com) | Website and booking system with an admin dashboard, booking engine sync and dynamic pricing, in two languages | Rust, Axum, PostgreSQL, Docker |
 | [Desa Suka Komen](https://desasukakomen.balitechsolution.com) | Interactive 3D village that grows from viewers' comments, with TikTok LIVE integration | Rust, Axum, Three.js, SQLite |
 | [School information system](https://github.com/sulaksana23/school-information-system) | Attendance, grades, schedules and reports for many schools, with each school's data kept separate | Laravel, React, TypeScript, MariaDB |
@@ -83,6 +84,7 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 - **Business systems:** cashier, orders, stock, billing, finance and reports
 - **Multi-branch or multi-tenant apps:** separate data and roles for each branch, school or owner
 - **Internal tools:** purchasing, supplier portals, single sign-on and user management
+- **Mobile apps:** Android apps that keep working without a connection
 - **Customer pages:** online booking, QR ordering, order tracking and tenant applications
 - **Landing pages:** fast, mobile-friendly pages the owner can update
 
@@ -92,13 +94,14 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 | --- | --- |
 | Backend | ![Laravel](https://img.shields.io/badge/Laravel-c2261c?style=flat-square&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-5a5f99?style=flat-square&logo=php&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-6b3a1e?style=flat-square&logo=rust&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white) |
 | Frontend | ![React](https://img.shields.io/badge/React-15616d?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-2b67ad?style=flat-square&logo=typescript&logoColor=white) ![Inertia.js](https://img.shields.io/badge/Inertia.js-7a45c9?style=flat-square&logo=inertia&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b7285?style=flat-square&logo=tailwindcss&logoColor=white) |
+| Mobile | ![Flutter](https://img.shields.io/badge/Flutter-02569b?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0b5c8a?style=flat-square&logo=dart&logoColor=white) |
 | Data | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-35618e?style=flat-square&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-3a6186?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-b8322a?style=flat-square&logo=redis&logoColor=white) |
 | Delivery | ![Docker](https://img.shields.io/badge/Docker-1d63b8?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2360c5?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white) |
 
 ## How I work
 
 - **Led with standards:** sprint planning, code review, documentation and release steps for the team.
-- **Tested:** the POS, laundry, school and KosManager repositories include automated tests.
+- **Tested:** the POS, Android cashier, laundry, school and KosManager repositories include automated tests.
 - **Documented:** main projects come with setup steps, screenshots or flow diagrams.
 - **Clear about limits:** the POS and LaundryOS READMEs list what the app doesn't do yet.
 
