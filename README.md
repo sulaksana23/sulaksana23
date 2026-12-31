@@ -62,15 +62,29 @@ Runs a laundry from drop-off to pickup.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://github.com/sulaksana23/pos-cashier"><img src="https://raw.githubusercontent.com/sulaksana23/pos-cashier/HEAD/docs/screens.png" alt="Four phone screens: picking items, choosing options, taking payment, and a receipt saved offline"></a>
+
+### [POS Cashier for Android](https://github.com/sulaksana23/pos-cashier)
+
+The point of sale on a phone. It keeps selling when the connection drops, then sends each sale to the server once.
+
+**Flutter, Dart, SQLite**
+
+[![CI status](https://github.com/sulaksana23/pos-cashier/actions/workflows/ci.yml/badge.svg)](https://github.com/sulaksana23/pos-cashier/actions/workflows/ci.yml)
+
+</td>
+</tr>
 </table>
 
-Screenshots use sample data. Both apps have an Indonesian interface.
+Screenshots use sample data. All three apps have an Indonesian interface.
 
 ## More work
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [POS Cashier](https://github.com/sulaksana23/pos-cashier) | Android cashier app for the point of sale that keeps selling offline and syncs later | Flutter, Dart, SQLite |
 | [The Ting Tings guest house](https://thetingtings.balitechsolution.com) | Website and booking system with an admin dashboard, booking engine sync and dynamic pricing, in two languages | Rust, Axum, PostgreSQL, Docker |
 | [Desa Suka Komen](https://desasukakomen.balitechsolution.com) | Interactive 3D village that grows from viewers' comments, with TikTok LIVE integration | Rust, Axum, Three.js, SQLite |
 | [School information system](https://github.com/sulaksana23/school-information-system) | Attendance, grades, schedules and reports for many schools, with each school's data kept separate | Laravel, React, TypeScript, MariaDB |
@@ -101,7 +115,7 @@ Screenshots use sample data. Both apps have an Indonesian interface.
 ## How I work
 
 - **Led with standards:** sprint planning, code review, documentation and release steps for the team.
-- **Tested:** the POS, Android cashier, laundry, school and KosManager repositories include automated tests.
+- **Tested:** the POS, Android cashier, laundry, school and boarding house repositories include automated tests.
 - **Documented:** main projects come with setup steps, screenshots or flow diagrams.
 - **Clear about limits:** the POS and LaundryOS READMEs list what the app doesn't do yet.
 
